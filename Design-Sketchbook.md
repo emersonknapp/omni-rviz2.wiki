@@ -54,6 +54,11 @@ Plays a lot like React, can use Application State as input to GUI function.
 
 Would be full rewrite of GUI.
 
+#### Idea C - just use Browser
+Then maybe you don't even need OSX and Windows builds of ROS2 at all. Put visualizers all in the browser and run ROS2 code in containers on those platforms.
+
+Open question on that: Device drivers via Docker on Windows and Mac? libuvc, CAN, serial connections
+
 ### Mobile
 #### Idea A - just use Web
 Run a browser on the the mobile device.
